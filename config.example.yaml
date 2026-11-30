@@ -1,0 +1,19 @@
+# Copy to config.yaml and override. Every key can also be set via EH_ env vars.
+# Example: EH_JUDGE_MODEL=openai EH_OPENAI_API_KEY=sk-...
+host: 127.0.0.1
+port: 8000
+api_token: dev-token
+
+database_url: sqlite+aiosqlite:///./evalharness.db
+
+judge_model: mock            # mock | openai | anthropic
+default_repetitions: 3
+default_concurrency: 4
+default_timeout_ms: 15000
+default_pass_threshold: 80.0
+
+pii_patterns_path: config/pii_patterns.json
+claims_lexicon_path: config/claims_lexicon.json
+cost_table_path: config/cost_table.json
+
+log_level: INFO
